@@ -1,0 +1,49 @@
+body {
+    font-family: sans-serif;
+    text-align: center;
+    margin-top: 50px;
+    background-image:linear-gradient(blue,lightblue);
+}
+h1{
+    color:violet
+}
+.board {
+    display: grid;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 20px;
+}
+
+.player {
+    padding: 20px;
+    border: 1px solid #ccc;
+    width: 150px;
+}
+
+.active {
+    background-color:orangered;
+    border: 2px solid black;
+    font-weight: bold;
+}
+
+#diceResult {
+    font-size: 24px;
+    margin: 20px;
+    height: 30px;
+    color: deeppink;
+}
+#diceResult img{
+    width: 40px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    color:lightgreen;
+    background-image:linear-gradient(red,pink) ;
+}
+
+.winner {
+    background-image:linear-gradient(gold,silver);
+    color: aqua;
+}
